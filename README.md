@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Back to <a href="https://github.com/devops-uz-support#track-b"><b>DevOps Portfolio</b></a> &nbsp;·&nbsp; <b>Topic:</b> on-prem &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/ansible-k8s-automation"><b>ansible-k8s-automation</b></a>
+  ⬅️ Back to <a href="https://github.com/nzhukov-ops#track-b"><b>DevOps Portfolio</b></a> &nbsp;·&nbsp; <b>Topic:</b> on-prem &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/ansible-k8s-automation"><b>ansible-k8s-automation</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Vault ESO](https://img.shields.io/badge/SECRETS-VAULT%20%2B%20ESO%20V1-000000?style=for-the-badge&logo=vault&logoColor=white)](#features)
 
 <p>
-  <a href="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml/badge.svg" alt="Kubernetes Manifest Validation" /></a>
+  <a href="https://github.com/nzhukov-ops/onprem-kubernetes-platform/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/onprem-kubernetes-platform/actions/workflows/ci.yml/badge.svg" alt="Kubernetes Manifest Validation" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Checks: yamllint, kubeconform" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20QUICK%20START-0066FF?style=for-the-badge" alt="Quick Start" /></a>
   <a href="topology/namespace-isolation.yaml"><img src="https://img.shields.io/badge/ISOLATION%20MANIFESTS-181717?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Isolation Manifests" /></a>
-  <a href="https://github.com/devops-uz-support#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ALL%20REPOS-10B981?style=for-the-badge" alt="All Repos" /></a>
+  <a href="https://github.com/nzhukov-ops#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ALL%20REPOS-10B981?style=for-the-badge" alt="All Repos" /></a>
 </p>
 
 </div>
@@ -50,7 +50,7 @@
 <a id="overview"></a>
 ## 💎 Overview &amp; Measured Impact
 
-Defines the **bare-metal Kubernetes runtime layer** built on clusters provisioned by **[ansible-k8s-automation →](https://github.com/devops-uz-support/ansible-k8s-automation)**. Replaces heavy cloud stacks with lean, sovereign self-hosted services and strict node isolation.
+Defines the **bare-metal Kubernetes runtime layer** built on clusters provisioned by **[ansible-k8s-automation →](https://github.com/nzhukov-ops/ansible-k8s-automation)**. Replaces heavy cloud stacks with lean, sovereign self-hosted services and strict node isolation.
 
 | Area | Result |
 | :--- | :--- |
@@ -187,7 +187,7 @@ Delivers fast PromQL and LogsQL telemetry in roughly 600–750 MiB RAM total —
 <details>
 <summary><b>Can this cluster stay private with zero open ports?</b></summary>
 
-Yes — pair it with **[cloudflare-zero-trust-edge](https://github.com/devops-uz-support/cloudflare-zero-trust-edge)** over outbound-only tunnels.
+Yes — pair it with **[cloudflare-zero-trust-edge](https://github.com/nzhukov-ops/cloudflare-zero-trust-edge)** over outbound-only tunnels.
 
 </details>
 
@@ -196,14 +196,14 @@ Yes — pair it with **[cloudflare-zero-trust-edge](https://github.com/devops-uz
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support#track-b">🏠 <b>Back to Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/ansible-k8s-automation"><b>ansible-k8s-automation</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops#track-b">🏠 <b>Back to Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/ansible-k8s-automation"><b>ansible-k8s-automation</b></a> &nbsp;·&nbsp;
   <a href="#deploy">quick start</a> &nbsp;·&nbsp;
   <a href="#security">security</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: on-prem.</b></p>
+<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: on-prem.</b></p>
 
 <p><sub>#OnPremises &nbsp;·&nbsp; #Kubernetes &nbsp;·&nbsp; #VictoriaMetrics &nbsp;·&nbsp; #VictoriaLogs &nbsp;·&nbsp; #Vault</sub></p>
 

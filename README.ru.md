@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Назад к <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-b"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> on-prem &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/ansible-k8s-automation/blob/main/README.ru.md"><b>ansible-k8s-automation</b></a>
+  ⬅️ Назад к <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-b"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> on-prem &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/ansible-k8s-automation/blob/main/README.ru.md"><b>ansible-k8s-automation</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Vault ESO](https://img.shields.io/badge/СЕКРЕТЫ-VAULT%20%2B%20ESO%20V1-000000?style=for-the-badge&logo=vault&logoColor=white)](#features)
 
 <p>
-  <a href="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml/badge.svg" alt="Kubernetes Manifest Validation" /></a>
+  <a href="https://github.com/nzhukov-ops/onprem-kubernetes-platform/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/onprem-kubernetes-platform/actions/workflows/ci.yml/badge.svg" alt="Kubernetes Manifest Validation" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Проверки: yamllint, kubeconform" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20БЫСТРЫЙ%20СТАРТ-0066FF?style=for-the-badge" alt="Быстрый старт" /></a>
   <a href="topology/namespace-isolation.yaml"><img src="https://img.shields.io/badge/МАНИФЕСТЫ%20ИЗОЛЯЦИИ-181717?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Манифесты изоляции" /></a>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
 </p>
 
 </div>
@@ -50,7 +50,7 @@
 <a id="overview"></a>
 ## 💎 Обзор и измеримый эффект
 
-Определяет **runtime-архитектуру bare-metal Kubernetes**, разворачиваемую с помощью **[ansible-k8s-automation →](https://github.com/devops-uz-support/ansible-k8s-automation/blob/main/README.ru.md)**. Заменяет тяжёлые облачные стеки лёгкими локальными сервисами со строгой изоляцией ролей.
+Определяет **runtime-архитектуру bare-metal Kubernetes**, разворачиваемую с помощью **[ansible-k8s-automation →](https://github.com/nzhukov-ops/ansible-k8s-automation/blob/main/README.ru.md)**. Заменяет тяжёлые облачные стеки лёгкими локальными сервисами со строгой изоляцией ролей.
 
 | Направление | Результат |
 | :--- | :--- |
@@ -187,7 +187,7 @@ onprem-kubernetes-platform/
 <details>
 <summary><b>Можно ли держать кластер полностью без открытых портов?</b></summary>
 
-Да — подключите **[cloudflare-zero-trust-edge](https://github.com/devops-uz-support/cloudflare-zero-trust-edge/blob/main/README.ru.md)** через исходящие туннели.
+Да — подключите **[cloudflare-zero-trust-edge](https://github.com/nzhukov-ops/cloudflare-zero-trust-edge/blob/main/README.ru.md)** через исходящие туннели.
 
 </details>
 
@@ -196,14 +196,14 @@ onprem-kubernetes-platform/
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-b">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/ansible-k8s-automation/blob/main/README.ru.md"><b>ansible-k8s-automation</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-b">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/ansible-k8s-automation/blob/main/README.ru.md"><b>ansible-k8s-automation</b></a> &nbsp;·&nbsp;
   <a href="#deploy">запуск</a> &nbsp;·&nbsp;
   <a href="#security">безопасность</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Автор и архитектор: <a href="https://devops-uz-support.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: on-prem.</b></p>
+<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: on-prem.</b></p>
 
 <p><sub>#OnPremises &nbsp;·&nbsp; #Kubernetes &nbsp;·&nbsp; #VictoriaMetrics &nbsp;·&nbsp; #VictoriaLogs &nbsp;·&nbsp; #Vault</sub></p>
 
