@@ -22,6 +22,12 @@
 [![Vault ESO](https://img.shields.io/badge/SECRETS-VAULT%20%2B%20ESO%20V1-000000?style=for-the-badge&logo=vault&logoColor=white)](#features)
 
 <p>
+  <a href="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml/badge.svg" alt="Kubernetes Manifest Validation" /></a>
+  &nbsp;·&nbsp;
+  <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Checks: yamllint, kubeconform" />
+</p>
+
+<p>
   <a href="#overview">💎 <b>Overview</b></a> &nbsp;·&nbsp;
   <a href="#features">✨ <b>Features</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works">⚡ <b>How It Works</b></a> &nbsp;·&nbsp;
@@ -197,7 +203,7 @@ Yes — pair it with **[cloudflare-zero-trust-edge](https://github.com/devops-uz
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Part of the <a href="https://github.com/devops-uz-support">DevOps Portfolio</a> — Topic: on-prem.</b></p>
+<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: on-prem.</b></p>
 
 <p><sub>#OnPremises &nbsp;·&nbsp; #Kubernetes &nbsp;·&nbsp; #VictoriaMetrics &nbsp;·&nbsp; #VictoriaLogs &nbsp;·&nbsp; #Vault</sub></p>
 

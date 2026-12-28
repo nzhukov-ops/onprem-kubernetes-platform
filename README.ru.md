@@ -22,6 +22,12 @@
 [![Vault ESO](https://img.shields.io/badge/СЕКРЕТЫ-VAULT%20%2B%20ESO%20V1-000000?style=for-the-badge&logo=vault&logoColor=white)](#features)
 
 <p>
+  <a href="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/onprem-kubernetes-platform/actions/workflows/ci.yml/badge.svg" alt="Kubernetes Manifest Validation" /></a>
+  &nbsp;·&nbsp;
+  <img src="https://img.shields.io/badge/CHECKS-YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Проверки: yamllint, kubeconform" />
+</p>
+
+<p>
   <a href="#overview">💎 <b>Обзор</b></a> &nbsp;·&nbsp;
   <a href="#features">✨ <b>Возможности</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works">⚡ <b>Как работает</b></a> &nbsp;·&nbsp;
@@ -197,7 +203,7 @@ onprem-kubernetes-platform/
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Часть <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md">DevOps-портфолио</a> — Тег: on-prem.</b></p>
+<p><b>Автор и архитектор: <a href="https://devops-uz-support.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: on-prem.</b></p>
 
 <p><sub>#OnPremises &nbsp;·&nbsp; #Kubernetes &nbsp;·&nbsp; #VictoriaMetrics &nbsp;·&nbsp; #VictoriaLogs &nbsp;·&nbsp; #Vault</sub></p>
 
