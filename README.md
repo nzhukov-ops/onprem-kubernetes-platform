@@ -203,7 +203,7 @@ Yes — pair it with **[cloudflare-zero-trust-edge](https://github.com/nzhukov-o
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: on-prem.</b></p>
+<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">nzhukov-ops</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: on-prem.</b></p>
 
 <p><sub>#OnPremises &nbsp;·&nbsp; #Kubernetes &nbsp;·&nbsp; #VictoriaMetrics &nbsp;·&nbsp; #VictoriaLogs &nbsp;·&nbsp; #Vault</sub></p>
 
